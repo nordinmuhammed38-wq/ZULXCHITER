@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>ZULXCITER STORE - Login</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Exo 2', sans-serif;
+    color: white;
+    text-align: center;
+    background-image: url('https://www.kindpng.com/picc/m/98-984720_killua-zoldyck-hunter-x-hunter-hunter-x-hunter.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+  }
+
+  /* LOGIN FORM */
+  #loginForm {
+    padding: 50px 20px;
+    background: rgba(0,0,0,0.7);
+    border-radius: 15px;
+    margin: 50px auto;
+    width: 320px;
+  }
+  input {
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    border: none;
+    width: 80%;
+  }
+  button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: #1E90FF;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+
+  /* MAIN CONTENT */
+  #mainContent {
+    display: none;
+    padding: 20px;
+    background: rgba(0,0,0,0.6);
+  }
+
+  header {
+    text-align: center;
+    padding: 25px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 28px;
+    background: rgba(0,0,0,0.7);
+    border-bottom: 2px solid #1e293b;
+    margin-bottom: 20px;
+  }
+
+  .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+  }
+
+  .card {
+    background: rgba(2,6,23,0.85);
+    border: 1px solid #1e293b;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s;
+  }
+
+  .card:hover {
+    transform: scale(1.05);
+    border-color: #22c55e;
+    box-shadow: 0 8px 20px rgba(34,197,94,0.4);
+  }
+
+  .price {
+    color: #22c55e;
+    font-weight: bold;
+    margin: 10px 0;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background: linear-gradient(45deg, #22c55e, #16a34a);
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+
+  .btn:hover {
+    background: linear-gradient(45deg, #16a34a, #22c55e);
+  }
+
+  footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+    color: #94a3b8;
+    margin-top: 20px;
+  }
+
+  @media (max-width: 500px) {
+    .container {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- LOGIN FORM -->
+<div id="loginForm">
+  <h2>Login</h2>
+  <input type="text" id="username" placeholder="Username"><br>
+  <input type="password" id="password" placeholder="Password"><br>
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="mainContent">
+  <header>🔥 ZULXCITER STORE 🔥</header>
+  <div class="container">
+
+    <!-- APK & Setting -->
+    <div class="card"><h3>APK Bluestack</h3><div class="price">RM3</div><a href="https://wa.me/60102769660?text=Saya%20nak%20APK%20Bluestack" class="btn">Order</a></div>
+    <div class="card"><h3>APK GGM Pro</h3><div class="price">RM3</div><a href="https://wa.me/60102769660?text=Saya%20nak%20APK%20GGM%20Pro" class="btn">Order</a></div>
+    <div class="card"><h3>Set Andro Easy Drag</h3><div class="price">RM0.50</div><a href="https://wa.me/60102769660?text=Saya%20nak%20Easy%20Drag" class="btn">Order</a></div>
+    <div class="card"><h3>APK Movie Box Premium</h3><div class="price">RM2.50</div><a href="https://wa.me/60102769660?text=Saya%20nak%20Movie%20Box" class="btn">Order</a></div>
+    <div class="card"><h3>Set Andro HTTPS</h3><div class="price">RM0.50</div><a href="https://wa.me/60102769660?text=Saya%20nak%20Set%20Andro%20HTTPS" class="btn">Order</a></div>
+    <div class="card"><h3>Panel Anti Ban</h3><div class="price">RM6</div><a href="https://wa.me/60102769660?text=Saya%20nak%20Panel%20Anti%20Ban" class="btn">Order</a></div>
+
+    <!-- KEY DRIP CLIENT -->
+    <div class="card"><h3>1 Hari</h3><div class="price">RM7–8</div><a href="https://wa.me/60102769660?text=Saya%20nak%201D" class="btn">Order</a></div>
+    <div class="card"><h3>3 Hari</h3><div class="price">RM10</div><a href="https://wa.me/60102769660?text=Saya%20nak%203D" class="btn">Order</a></div>
+    <div class="card"><h3>7 Hari</h3><div class="price">RM18–19</div><a href="https://wa.me/60102769660?text=Saya%20nak%207D" class="btn">Order</a></div>
+
+    <!-- JASA GAME -->
+    <div class="card"><h3>Jasa Gendong CS Rank (3 Game)</h3><div class="price">RM1</div><a href="https://wa.me/60102769660?text=Saya%20nak%20CS%20Rank" class="btn">Order</a></div>
+    <div class="card"><h3>Jasa Gendong BR Rank (1 Game)</h3><div class="price">RM1</div><a href="https://wa.me/60102769660?text=Saya%20nak%20BR%20Rank" class="btn">Order</a></div>
+    <div class="card"><h3>Import Laga Per Game</h3><div class="price">RM1</div><a href="https://wa.me/60102769660?text=Saya%20nak%20Import%20Laga" class="btn">Order</a></div>
+    <div class="card"><h3>Import War</h3><div class="price">RM0.50</div><a href="https://wa.me/60102769660?text=Saya%20nak%20Import%20War" class="btn">Order</a></div>
+
+    <!-- FREE FIRE DIAMOND -->
+    <div class="card"><h3>25 DM</h3><div class="price">RM1.20</div><a href="https://wa.me/60102769660?text=Saya%20nak%2025%20DM" class="btn">Order</a></div>
+    <div class="card"><h3>50 DM</h3><div class="price">RM2.20</div><a href="https://wa.me/60102769660?text=Saya%20nak%2050%20DM" class="btn">Order</a></div>
+    <div class="card"><h3>100 DM</h3><div class="price">RM4</div><a href="https://wa.me/60102769660?text=Saya%20nak%20100%20DM" class="btn">Order</a></div>
+    <div class="card"><h3>300 DM</h3><div class="price">RM13</div><a href="https://wa.me/60102769660?text=Saya%20nak%20300%20DM" class="btn">Order</a></div>
+
+    <!-- EVO -->
+    <div class="card"><h3>3 Hari</h3><div class="price">RM3</div><a href="https://wa.me/60102769660?text=Saya%20nak%20Evo%203Hari" class="btn">Order</a></div>
+    <div class="card"><h3>7 Hari</h3><div class="price">RM5</div><a href="https://wa.me/60102769660?text=Saya%20nak%20Evo%207Hari" class="btn">Order</a></div>
+    <div class="card"><h3>30 Hari</h3><div class="price">RM15</div><a href="https://wa.me/60102769660?text=Saya%20nak%20Evo%2030Hari" class="btn">Order</a></div>
+
+    <!-- PASS FF -->
+    <div class="card"><h3>Weekly Lite</h3><div class="price">RM2.50</div><a href="https://wa.me/60102769660?text=Saya%20nak%20Weekly%20Lite" class="btn">Order</a></div>
+    <div class="card"><h3>Weekly Pass</h3><div class="price">RM6.70</div><a href="https://wa.me/60102769660?text=Saya%20nak%20Weekly" class="btn">Order</a></div>
+    <div class="card"><h3>Monthly Pass</h3><div class="price">RM33</div><a href="https://wa.me/60102769660?text=Saya%20nak%20Monthly" class="btn">Order</a></div>
+
+    <!-- MOBILE LEGENDS DIAMOND -->
+    <div class="card"><h3>28 DM</h3><div class="price">RM2.20</div><a href="https://wa.me/60102769660?text=Saya%20nak%2028%20DM" class="btn">Order</a></div>
+    <div class="card"><h3>42 DM</h3><div class="price">RM3.25</div><a href="https://wa.me/60102769660?text=Saya%20nak%2042%20DM" class="btn">Order</a></div>
+    <div class="card"><h3>55 DM</h3><div class="price">RM4.25</div><a href="https://wa.me/60102769660?text=Saya%20nak%2055%20DM" class="btn">Order</a></div>
+    <div class="card"><h3>70 DM</h3><div class="price">RM5.35</div><a href="https://wa.me/60102769660?text=Saya%20nak%2070%20DM" class="btn">Order</a></div>
+    <div class="card"><h3>148 DM</h3><div class="price">RM10.15</div><a href="https://wa.me/60102769660?text=Saya%20nak%20148%20DM" class="btn">Order</a></div>
+    <div class="card"><h3>278 DM</h3><div class="price">RM20.20</div><a href="https://wa.me/60102769660?text=Saya%20nak%20278%20DM" class="btn">Order</a></div>
+    <div class="card"><h3>355 DM</h3><div class="price">RM24.10</div><a href="https://wa.me/60102769660?text=Saya%20nak%20355%20DM" class="btn">Order</a></div>
+
+    <!-- PASS ML -->
+    <div class="card"><h3>Weekly Pass ML</h3><div class="price">RM9</div><a href="https://wa.me/60102769660?text=Saya%20nak%20Weekly%20Pass%20ML" class="btn">Order</a></div>
+    <div class="card"><h3>Twilight Pass ML</h3><div class="price">RM46</div><a href="https://wa.me/60102769660?text=Saya%20nak%20Twilight%20Pass%20ML" class="btn">Order</a></div>
+
+  </div>
+  <footer>© 2026 ZULXCITER STORE</footer>
+</div>
+
+<script>
+  const correctUsername = "zul";
+  const correctPassword = "zul123";
+
+  function login() {
+    const username = document.getElementById("username").value;
+    const password = document.getElementById("password").value;
+
+    if(username === correctUsername && password === correctPassword) {
+      document.getElementById("loginForm").style.display = "none";
+      document.getElementById("mainContent").style.display = "block";
+    } else {
+      alert("Username atau Password salah!");
+    }
+  }
+</script>
+
+</body>
+</html>
